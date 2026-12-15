@@ -1,98 +1,98 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta name="google-site-verification" content="jRRRHvJ3o7L-u_-xq6dwjkdH-i5qH7d4ELMVAprtjss" />
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Multiverso Studios crea eventos, series y experiencias en Minecraft." />
-  <title>Multiverso Studios</title>
-  <link rel="icon" type="image/png" href="imagenes/favicon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>🪐</title>
+<meta name="claude:search" content="Página de mantenimiento con cuenta regresiva en dígitos de siete segmentos hasta el 1 de enero de 2028. Muestra meses, días, horas, minutos y segundos, y un botón Agendar que añade la fecha a tu calendario. Fondo negro con luces difuminadas, estilo neón.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sue+Ellen+Francisco&family=Open+Sans:wght@600&family=DM+Sans:wght@600&display=swap">
+<style>
+:root{--bg:#050507;--fg:#fff;--dim:rgba(255,255,255,.12);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--fg);font-family:"Open Sans",system-ui,sans-serif;display:grid;place-items:center;overflow:hidden;position:relative}
+.glow{position:fixed;border-radius:50%;filter:blur(90px);pointer-events:none}
+.g1{width:42vw;height:42vw;left:-14vw;top:22vh;background:rgba(20,110,130,.45)}
+.g2{width:36vw;height:36vw;right:-10vw;top:-12vw;background:rgba(150,30,40,.5)}
+.g3{width:40vw;height:30vw;left:18vw;bottom:-18vw;background:rgba(90,50,160,.4)}
+main{position:relative;display:flex;flex-direction:column;align-items:center;gap:28px;padding:24px;text-align:center}
+.title{display:flex;align-items:center;gap:20px}
+.title h1{font:400 clamp(40px,6vw,76px)/1 "Sue Ellen Francisco","Segoe Script",cursive;margin:0;text-shadow:0 0 18px rgba(255,255,255,.25)}
+.planet{width:clamp(60px,8vw,104px);height:auto;display:block}
+.clock{display:flex;gap:clamp(8px,1.6vw,22px)}
+.unit{display:flex;flex-direction:column;align-items:center;gap:6px}
+.digits{display:flex;gap:6px}
+.digits svg{width:clamp(22px,3.6vw,40px);height:auto;overflow:visible}
+.seg{stroke:var(--dim);stroke-width:5;stroke-linecap:round;transition:stroke .15s}
+.seg.on{stroke:#fff;filter:drop-shadow(0 0 3px rgba(255,255,255,.8))}
+.unit span{font-weight:600;font-size:clamp(12px,1.4vw,17px)}
+.btn{font:600 22px "DM Sans",sans-serif;color:#fff;border:0;border-radius:999px;padding:16px 29px;cursor:pointer;background:linear-gradient(90deg,#f0407a,#9b5cff 55%,#4fa8ff)}
+.btn:hover{filter:brightness(1.12)}
+.btn:focus-visible,.opt:focus-visible,.x:focus-visible{outline:3px solid #fff;outline-offset:3px}
+dialog{border:1px solid rgba(255,255,255,.18);border-radius:20px;background:#101015;color:#fff;padding:28px;max-width:min(92vw,380px);font-family:"Open Sans",sans-serif}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+dialog h2{margin:0 0 6px;font-size:20px}
+dialog p{margin:0 0 18px;color:#b9b9c6;font-size:15px}
+.opt{display:block;text-align:center;text-decoration:none;color:#fff;padding:13px;border-radius:12px;background:rgba(255,255,255,.08);margin-bottom:10px;font-weight:600}
+.opt:hover{background:rgba(255,255,255,.16)}
+.x{background:none;border:0;color:#b9b9c6;cursor:pointer;font:inherit;display:block;margin:6px auto 0}
+</style>
 </head>
 <body>
-  <div id="header"></div>
+<div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
+<main>
+  <div class="title">
+    <img class="planet" src="logo.png" alt="Logo">
+    <h1>Estamos Mejorando…</h1>
+  </div>
+  <div class="clock" id="clock" role="timer" aria-label="Cuenta regresiva al 1 de enero de 2028"></div>
+  <button class="btn" id="agendar">Agendar</button>
+</main>
 
-  <main>
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-copy reveal">
-        <p class="kicker">Estudio creativo independiente</p>
-        <h1>Creamos eventos<br><span class="gradient-text">de otro universo.</span></h1>
-        <p>Diseñamos eventos, series y torneos que transforman Minecraft en una experiencia para recordar.</p>
-        <a class="btn primary" href="acerca.html">Explorar más sobre nosotros ↓</a>
-      </div>
-      <div class="hero-visual reveal">
-        <div class="planet">
-          <img src="imagenes/logo.png" alt="Multiverso Studios" />
-        </div>
-      </div>
-    </section>
+<dialog id="dlg">
+  <h2>Agenda el lanzamiento</h2>
+  <p>1 de enero de 2028. Elige tu calendario.</p>
+  <a class="opt" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Lanzamiento&details=Nuestro%20nuevo%20sitio%20ya%20est%C3%A1%20listo&dates=20280101/20280102">Google Calendar</a>
+  <a class="opt" target="_blank" rel="noopener" href="https://outlook.live.com/calendar/0/deeplink/compose?subject=Lanzamiento&startdt=2028-01-01&enddt=2028-01-02&allday=true">Outlook</a>
+  <button class="x" id="cerrar">Cerrar</button>
+</dialog>
 
-    <!-- PROYECTOS DESTACADOS -->
-    <section class="section">
-      <h2 class="section-title reveal">Mundos que ya <span class="gradient-text">hicimos realidad.</span></h2>
-      <div class="card-grid" style="margin-top:2rem">
-        <a class="media-card reveal" href="minecraft.html">
-          <img src="imagenes/nexus-cup-iii.png" alt="Nexus Cup III" />
-          <div class="card-body">
-            <h3>Nexus Cup III</h3>
-            <p>10 nov 2025</p>
-          </div>
-        </a>
-        <a class="media-card reveal" href="minecraft.html">
-          <img src="imagenes/deadland.png" alt="Deadland" />
-          <div class="card-body">
-            <h3>Deadland</h3>
-            <p>23 Julio 2026</p>
-          </div>
-        </a>
-        <a class="media-card reveal" href="minecraft.html">
-          <img src="imagenes/viernes-terrorifico.png" alt="Viernes Terrorífico" />
-          <div class="card-body">
-            <h3>Viernes Terrorífico</h3>
-            <p>21 Agosto 2026</p>
-          </div>
-        </a>
-        <a class="media-card reveal" href="minecraft.html">
-          <div class="card-cta">Ver todos<br>los proyectos</div>
-        </a>
-      </div>
-    </section>
-
-    <!-- COLABORADORES -->
-    <section class="section" style="padding-top:1rem">
-      <h2 class="section-title reveal">Las ideas crecen <span class="gradient-text">en compañía.</span></h2>
-      <div class="card-grid" style="margin-top:2rem;max-width:36rem;margin-left:auto;margin-right:auto">
-        <a class="media-card reveal" href="colaboradores.html">
-          <img src="imagenes/extrayp.png" alt="ExtraYP" />
-          <div class="card-body">
-            <h3>ExtraYP</h3>
-          </div>
-        </a>
-        <a class="media-card reveal" href="colaboradores.html">
-          <img src="imagenes/reorline.png" alt="Reorline" />
-          <div class="card-body">
-            <h3>Reorline</h3>
-          </div>
-        </a>
-        <a class="media-card reveal" href="colaboradores.html">
-          <div class="card-cta">Ver más<br>Colaboradores</div>
-        </a>
-      </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="section" style="text-align:center;padding-bottom:5rem">
-      <p class="kicker reveal" style="justify-content:center">Tu idea puede ser la siguiente</p>
-      <h2 class="section-title reveal">¿Creamos algo<br><span class="gradient-text">juntos?</span></h2>
-      <p class="section-intro reveal">Cuéntanos sobre tu evento, comunidad o colaboración.</p>
-      <a class="btn primary reveal" href="contacto.html">Contactar al estudio →</a>
-    </section>
-  </main>
-
-  <div id="footer"></div>
-  <script src="script.js"></script>
+<script>
+// Fecha objetivo fija: no depende de recargas, siempre se calcula con el reloj del dispositivo.
+var TARGET = new Date(2028, 0, 1, 0, 0, 0);
+var LABELS = ["Mes","Días","Horas","Minutos","Segundos"];
+// segmentos a,b,c,d,e,f,g por dígito
+var MAP = ["1111110","0110000","1101101","1111001","0110011","1011011","1011111","1110000","1111111","1111011"];
+var P = [[8,6,32,6],[36,10,36,32],[36,40,36,62],[8,66,32,66],[4,40,4,62],[4,10,4,32],[8,36,32,36]];
+function digit(){
+  var s='<svg viewBox="0 0 40 72" aria-hidden="true">';
+  P.forEach(function(p){s+='<line class="seg" x1="'+p[0]+'" y1="'+p[1]+'" x2="'+p[2]+'" y2="'+p[3]+'"/>';});
+  return s+'</svg>';
+}
+var clock=document.getElementById("clock"), cells=[];
+LABELS.forEach(function(l){
+  var u=document.createElement("div"); u.className="unit";
+  u.innerHTML='<div class="digits">'+digit()+digit()+'</div><span>'+l+'</span>';
+  clock.appendChild(u); cells.push(u.querySelectorAll("svg"));
+});
+function set(svg,n){var m=MAP[n];svg.querySelectorAll(".seg").forEach(function(s,i){s.classList.toggle("on",m[i]==="1");});}
+function pad(n){return (n<10?"0":"")+n;}
+function tick(){
+  var now=new Date(), v=[0,0,0,0,0];
+  if(now<TARGET){
+    var m=(TARGET.getFullYear()-now.getFullYear())*12+TARGET.getMonth()-now.getMonth();
+    var a=new Date(now.getFullYear(),now.getMonth()+m,now.getDate(),now.getHours(),now.getMinutes(),now.getSeconds());
+    if(a>TARGET){m--;a=new Date(now.getFullYear(),now.getMonth()+m,now.getDate(),now.getHours(),now.getMinutes(),now.getSeconds());}
+    var r=Math.floor((TARGET-a)/1000);
+    v=[m,Math.floor(r/86400),Math.floor(r%86400/3600),Math.floor(r%3600/60),r%60];
+  }
+  v.forEach(function(n,i){var t=pad(n);set(cells[i][0],+t[0]);set(cells[i][1],+t[1]);});
+}
+tick(); setInterval(tick,250);
+var dlg=document.getElementById("dlg");
+document.getElementById("agendar").onclick=function(){dlg.showModal();};
+document.getElementById("cerrar").onclick=function(){dlg.close();};
+dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close();});
+</script>
 </body>
 </html>
